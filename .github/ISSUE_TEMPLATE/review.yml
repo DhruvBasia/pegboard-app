@@ -10,11 +10,11 @@ body:
     attributes:
       label: How was it?
       options:
-        - 5 - I'd use it again
-        - 4 - Good, with small problems
-        - 3 - Okay
-        - 2 - Hard to use
-        - 1 - It didn't work for me
+        - "5 - I'd use it again"
+        - "4 - Good, with small problems"
+        - "3 - Okay"
+        - "2 - Hard to use"
+        - "1 - It didn't work for me"
     validations:
       required: true
   - type: textarea
@@ -33,6 +33,6 @@ body:
     attributes:
       label: If it did everything you needed, would you pay for it once?
       options:
-        - No, only if it's free
-        - Maybe, for the right features
-        - Yes
+        - "No, only if it's free"
+        - "Maybe, for the right features"
+        - "Yes"
