@@ -1,0 +1,38 @@
+name: Leave a review
+description: Tell me what you used it for and how it went. Takes about a minute.
+title: "Review: "
+body:
+  - type: markdown
+    attributes:
+      value: Reviews are public, so please leave out private details and files.
+  - type: dropdown
+    id: rating
+    attributes:
+      label: How was it?
+      options:
+        - 5 - I'd use it again
+        - 4 - Good, with small problems
+        - 3 - Okay
+        - 2 - Hard to use
+        - 1 - It didn't work for me
+    validations:
+      required: true
+  - type: textarea
+    id: used
+    attributes:
+      label: What did you use it for?
+      placeholder: For example, shrinking a photo to under 50 KB for a form
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What should be better, or what's missing?
+  - type: dropdown
+    id: pay
+    attributes:
+      label: If it did everything you needed, would you pay for it once?
+      options:
+        - No, only if it's free
+        - Maybe, for the right features
+        - Yes

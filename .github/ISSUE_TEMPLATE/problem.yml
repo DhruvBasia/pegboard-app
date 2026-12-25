@@ -1,0 +1,29 @@
+name: Report a problem
+description: Something failed, looked wrong or was confusing.
+title: "Problem: "
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public, so please leave out private details and files.
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool?
+      placeholder: For example, Edit PDF
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What did you do, and what happened?
+      description: If Pegboard showed a message, copy it here.
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Your Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - Not sure
