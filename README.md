@@ -16,9 +16,22 @@ It works on 64-bit Windows 10 and 11.
 
 **Windows may say "Windows protected your PC".** That's because this beta isn't signed with a paid certificate. If you downloaded it from this page, choose **More info**, then **Run anyway**.
 
-## On a phone?
+## Use it on your phone
 
-**[Open Pegboard for phones](https://dhruvbasia.github.io/pegboard-phone/)** on your iPhone or Android phone. There's nothing to download. It signs PDFs, turns photos into PDFs, compresses photos to a KB size and more, and your files stay on the phone.
+<img src="phone.png" alt="Pegboard on a phone" width="250" align="right">
+
+**[Open Pegboard for phones](https://dhruvbasia.github.io/pegboard-phone/)** on your iPhone or Android phone. There's nothing to download from a store, and your files stay on the phone.
+
+It can sign PDFs, turn photos into a PDF, merge, split and reorder PDFs, compress photos to an exact KB size, resize, crop, convert and make QR codes. The Windows app does more.
+
+**Add it to your home screen** to give it its own icon and use it without internet:
+
+- **iPhone:** open the link in Safari, tap **Share**, then **Add to Home Screen**.
+- **Android:** open the link in Chrome, open the menu, then tap **Add to Home screen** or **Install app**.
+
+On Android, you can then share a photo or PDF from another app straight to Pegboard.
+
+<br clear="both">
 
 ## Tell me what you think
 
