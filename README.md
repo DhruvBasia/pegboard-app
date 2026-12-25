@@ -14,6 +14,10 @@ Everything runs on your own PC. No account, no limits, no watermarks, and your f
 
 It works on 64-bit Windows 10 and 11.
 
+## On a phone?
+
+**[Open Pegboard for phones](https://dhruvbasia.github.io/pegboard-phone/)** on your iPhone or Android phone. There's nothing to download. It signs PDFs, turns photos into PDFs, compresses photos to a KB size and more, and your files stay on the phone.
+
 **Windows may say "Windows protected your PC".** That's because this beta isn't signed with a paid certificate. If you downloaded it from this page, choose **More info**, then **Run anyway**.
 
 ## Tell me what you think
