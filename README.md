@@ -22,7 +22,14 @@ It works on 64-bit Windows 10 and 11.
 
 **[Open Pegboard for phones](https://dhruvbasia.github.io/pegboard-phone/)** on your iPhone or Android phone. There's nothing to download from a store, and your files stay on the phone.
 
-It can sign PDFs, turn photos into a PDF, merge, split and reorder PDFs, compress photos to an exact KB size, resize, crop, convert and make QR codes. The Windows app does more.
+It has 22 tools:
+
+- **PDF:** sign, make from photos, merge, split, reorder, compress to a KB size, add or remove a password, take out text or pictures
+- **Scans:** read the text in English and Hindi
+- **Photos:** compress to an exact KB size, resize, crop, convert, QR codes
+- **Video:** trim, remove sound, save the audio
+
+The Windows app does more, like editing the text in a PDF and working with Office files.
 
 **Add it to your home screen** to give it its own icon and use it without internet:
 
