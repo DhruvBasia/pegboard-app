@@ -22,8 +22,9 @@ It works on 64-bit Windows 10 and 11.
 
 **[Open Pegboard for phones](https://dhruvbasia.github.io/pegboard-phone/)** on your iPhone or Android phone. There's nothing to download from a store, and your files stay on the phone.
 
-It has 22 tools:
+It has Form Kit and 22 tools:
 
+- **Form Kit:** your photo, signature and documents, made to a form's exact pixels and KB
 - **PDF:** sign, make from photos, merge, split, reorder, compress to a KB size, add or remove a password, take out text or pictures
 - **Scans:** read the text in English and Hindi
 - **Photos:** compress to an exact KB size, resize, crop, convert, QR codes
@@ -47,6 +48,10 @@ This is a beta, and honest reviews are the reason it's here. [Leave a review or 
 Reviews are public, so please don't attach private files.
 
 ## What it does
+
+**Form Kit** gets your photo, signature, thumb impression and documents to the exact size an online form asks for. Paste the form's instructions and it reads the rules, cleans up a photographed signature, makes every file, and checks each one. Rules change, so always compare what it read with your form.
+
+![Fitting a photo, cleaning up a signature, and the finished set](form-kit.png)
 
 | PDF | Images | Video and audio |
 | --- | --- | --- |
