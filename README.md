@@ -68,7 +68,12 @@ Reviews are public, so please don't attach private files.
 - When you change text in a PDF, it keeps the PDF's own font and size, but text doesn't flow onto the next line.
 - Reading text from scans works best with English and other Latin letters.
 - Finished files go to `Downloads\Pegboard`. You can pick another folder under File > Change save folder.
+- When there's a new version, an **Update** button appears at the bottom left. Pegboard asks GitHub once a day and sends nothing about you. You can turn that off in Help > About.
 - To remove the app, use Windows Settings > Apps > Installed apps. The files you made stay.
+
+## Made by
+
+[Dhruv Basia](https://github.com/DhruvBasia)
 
 ## Licence
 
